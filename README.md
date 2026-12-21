@@ -1,2 +1,1 @@
-# bbseed-sym7
-security research fixture
+BBH6SYMCTL
